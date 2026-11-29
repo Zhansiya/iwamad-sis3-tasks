@@ -9,6 +9,9 @@
     "ios": {
       "supportsTablet": true
     },
+    "experiments": {
+      "baseUrl": "/iwamad-sis3-tasks"
+    },
     "android": {
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
