@@ -10,6 +10,7 @@ export default function RootLayout() {
                     screenOptions={{
                         headerTransparent: false,
                         headerLargeTitle: false,
+                         headerTintColor: "#4f46e5",
                         headerStyle: {
                             backgroundColor: "#ffffff",
                         },
